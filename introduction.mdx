@@ -1,0 +1,95 @@
+---
+title: Welcome to Chaiyphop Nilpat Documentation
+description: An overview of Chaiyphop Nilpat's documentation platform, designed to help you organize and manage project documentation efficiently.
+---
+
+## Overview
+
+Chaiyphop Nilpat Documentation provides a powerful platform to create, organize, and publish your project documentation. You build interactive docs using MDX with rich components like tabs, steps, and cards. The platform supports version control, search, and custom branding to streamline your workflow.
+
+<Columns cols={3}>
+  <Card title="Interactive Components" icon="components" href="/docs/components">
+    Enhance readability with `<Callout>`, `<Steps>`, and `<Tabs>`.
+  </Card>
+  <Card title="Versioned Docs" icon="git-branch" href="/docs/versions">
+    Maintain multiple versions and changelog entries effortlessly.
+  </Card>
+  <Card title="Custom Branding" icon="palette" href="/docs/branding">
+    Apply your brand color `#3B82F6` and logos across all pages.
+  </Card>
+</Columns>
+
+## Key Benefits
+
+You gain efficiency in project management through these core advantages:
+
+- **Centralized Organization**: Keep all docs in one searchable space.
+- **Rich Media Support**: Embed images, videos, and diagrams seamlessly.
+- **Collaboration Tools**: Share edits and track changes with your team.
+
+<Callout kind="tip">
+  Start small by creating your first project to experience these benefits immediately.
+</Callout>
+
+<Tabs>
+  <Tab title="Solo Developers" icon="user">
+    Focus on quick setup and personal publishing.
+  </Tab>
+  <Tab title="Teams" icon="users">
+    Leverage permissions and real-time previews for collaborative editing.
+  </Tab>
+</Tabs>
+
+## Getting Started
+
+Follow these steps to launch your first documentation site.
+
+<Steps>
+  <Step title="Create Account" icon="user-plus">
+    Sign up at `https://app.chaiyphopnilpat.com` with your email.
+  </Step>
+  <Step title="New Project" icon="plus">
+    Click "New Project" and name it, like "My App Docs".
+  </Step>
+  <Step title="Add Pages" icon="file-text">
+    Create `introduction.mdx` and add frontmatter:
+
+    <CodeGroup tabs="MDX">
+```mdx
+---
+title: My Project
+description: Overview page
+---
+```
+    </CodeGroup>
+  </Step>
+  <Step title="Publish" icon="globe">
+    Preview and deploy with one click.
+  </Step>
+</Steps>
+
+## Brand Guidelines
+
+Adhere to these guidelines for consistent branding.
+
+<ExpandableGroup>
+  <Expandable title="Primary Color" default-open="true">
+    Use `#3B82F6` for links, buttons, and accents. Avoid shades outside `200`-`700` range.
+  </Expandable>
+  <Expandable title="Typography">
+    Headings: Inter font, bold. Body: 16px base size.
+  </Expandable>
+  <Expandable title="Icons">
+    Source from Lucide library, like `zap` for speed or `shield` for security.
+  </Expandable>
+</ExpandableGroup>
+
+```mermaid
+graph LR
+    A[Start Project] --> B[Add Pages]
+    B --> C[Customize Brand]
+    C --> D[Publish Docs]
+    D --> E[Share & Collaborate]
+```
+
+This platform empowers you to manage documentation at scale. Explore components next to build engaging pages.

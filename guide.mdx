@@ -1,0 +1,130 @@
+---
+title: User Guide: Organizing Documentation
+description: Learn how to structure, edit, and collaborate on your project documentation within the platform.
+---
+
+## Overview
+
+Organize your Chaiyphop Nilpat Documentation effectively to keep your project knowledge accessible. You create folders, edit with rich tools, collaborate with team members, and track changes using version control. This guide covers essential practices for maintaining structured docs.
+
+<Callout kind="tip">
+  Start with a clear hierarchy: use folders for major sections like `guides/`, `api/`, and `changelog/`.
+</Callout>
+
+## Document Hierarchy and Folders
+
+Build a logical structure to navigate your documentation easily. Create nested folders to group related pages.
+
+```mermaid
+graph TD
+    A[Root] --> B[guides]
+    A --> C[api]
+    A --> D[changelog]
+    B --> E[quickstart.mdx]
+    B --> F[advanced.mdx]
+    C --> G[endpoints.mdx]
+```
+
+<Columns cols={3}>
+  <Card title="Create Folders" icon="folder" href="#">
+    Right-click in the file explorer to add new folders.
+  </Card>
+  <Card title="Move Pages" icon="move" href="#">
+    Drag and drop files between folders for reorganization.
+  </Card>
+  <Card title="Search" icon="search" href="#">
+    Use the global search to find pages across your hierarchy.
+  </Card>
+</Columns>
+
+## Editing and Formatting Tools
+
+Edit pages using the built-in Markdown editor with live preview. Access formatting tools from the toolbar.
+
+<Tabs>
+  <Tab title="Basic Formatting" icon="edit-3">
+    Use standard Markdown syntax for headings, lists, and links.
+
+    <CodeGroup tabs="Headings,Bold,Lists">
+```markdown
+## H2 Heading
+
+**Bold text**
+
+- Item 1
+- Item 2
+```
+```markdown
+### H3 Heading
+
+**Important note**
+
+1. First step
+2. Second step
+```
+```markdown
+#### H4 Detail
+
+_Italic text_
+
+* Bullet point
+* Another point
+```
+    </CodeGroup>
+  </Tab>
+  <Tab title="Advanced Components" icon="code">
+    Insert MDX components like `<Callout>` for notices.
+
+    ```jsx
+    <Callout kind="info">
+      This highlights key information.
+    </Callout>
+    ```
+  </Tab>
+</Tabs>
+
+<Steps>
+  <Step title="Open Editor" icon="edit">
+    Click any `.mdx` file to enter edit mode.
+  </Step>
+  <Step title="Preview Changes" icon="eye">
+    Toggle the split view to see live rendering.
+  </Step>
+  <Step title="Save and Publish" icon="save">
+    Hit save to update the live documentation site.
+  </Step>
+</Steps>
+
+## Collaboration Features
+
+Invite team members to co-edit pages in real-time. Assign roles like editor or viewer.
+
+| Feature | Description | Use Case |
+|---------|-------------|----------|
+| Real-time Editing | Multiple users edit simultaneously | Team brainstorming sessions |
+| Comments | Add inline feedback | Review cycles |
+| Permissions | Control access per folder | Secure sensitive API docs |
+| Notifications | Get alerts on changes | Stay updated on updates |
+
+Share links to specific pages or folders for external reviewers.
+
+## Version Control Basics
+
+Track changes with built-in Git integration. Commit messages help trace history.
+
+<ExpandableGroup>
+  <Expandable title="How to Commit Changes" default-open="true">
+    1. Edit your page.
+    2. Click "Commit" and add a descriptive message like "Fix typo in quickstart".
+    3. Push to main branch for live updates.
+  </Expandable>
+  <Expandable title="Revert Changes">
+    View history, select a commit, and restore previous version.
+  </Expandable>
+</ExpandableGroup>
+
+<Callout kind="alert">
+  Always write clear commit messages: "Add user guide section" instead of "Update".
+</Callout>
+
+Follow these steps to keep your Chaiyphop Nilpat Documentation organized, collaborative, and up-to-date.

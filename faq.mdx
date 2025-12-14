@@ -1,0 +1,138 @@
+---
+title: Frequently Asked Questions
+description: Common questions and answers about using Chaiyphop Nilpat Documentation to address user concerns quickly.
+---
+
+## Overview
+
+You encounter common challenges when managing documentation in Chaiyphop Nilpat Documentation. This page answers frequent questions across troubleshooting, organization best practices, integrations, and support. Use the expandable sections below to find quick solutions.
+
+<Callout kind="tip">
+  Bookmark this page for ongoing reference. Search your browser for specific keywords to jump to answers.
+</Callout>
+
+## Troubleshooting Common Issues
+
+Resolve typical problems with these targeted steps.
+
+<Steps>
+  <Step title="Check Page Parsing Errors" icon="bug">
+    Inspect your MDX files for common syntax issues:
+
+    - Ensure no raw `{` or `}` characters in prose—wrap them in backticks like `{variable}`.
+    - Verify frontmatter has no blank lines inside.
+    - Start content with `##` headings, never `#`.
+
+    Run a local preview to catch errors early.
+  </Step>
+  <Step title="Fix Build Failures" icon="terminal">
+    Update dependencies and clear cache:
+
+    ````bash
+    npm install
+    rm -rf .next
+    npm run dev
+    ````
+
+    Check console logs for specific error messages.
+  </Step>
+  <Step title="Resolve Image Loading" icon="image">
+    Add `width` and `height` attributes to `<Image>` components:
+
+    ```jsx
+    <Image
+      src="/screenshots/dashboard.png"
+      alt="Dashboard overview"
+      width={800}
+      height={600}
+    />
+    ```
+  </Step>
+</Steps>
+
+## Best Practices for Organization
+
+Follow these guidelines to keep your docs structured and scalable.
+
+<ExpandableGroup>
+  <Expandable title="How do I structure nested pages?">
+    Use a clear hierarchy with H2 for main sections, H3 for subsections, and H4 for details. Group related topics under parent pages in your navigation config. Limit pages to 250+ words for readability.
+  </Expandable>
+
+  <Expandable title="What components enhance readability?">
+    Mix 5-8 components per page: `<Columns>` for features, `<Tabs>` for platforms, `<Steps>` for guides. Avoid overusing `<Callout>`—limit to 1-2 per section.
+  </Expandable>
+
+  <Expandable title="How to handle versioned content?">
+    Use `<Update>` components in changelog.mdx for release notes. Tag changes like `{["feature", "bugfix"]}` to filter history.
+  </Expandable>
+</ExpandableGroup>
+
+## Integration Queries
+
+Integrate Chaiyphop Nilpat Documentation with your tools seamlessly.
+
+<Tabs>
+  <Tab title="GitHub" icon="github">
+    Connect your repo for automatic deployments.
+
+    <CodeGroup tabs="npm,yarn">
+    ````bash
+    npm install @chaiyphop-nilpat/docs
+    ````
+
+    ````bash
+    yarn add @chaiyphop-nilpat/docs
+    ````
+    </CodeGroup>
+  </Tab>
+  <Tab title="Vercel" icon="cloud">
+    Deploy with one click:
+
+    ```bash
+    vercel --prod
+    ```
+
+    Set environment variable `NEXT_PUBLIC_API_URL=https://api.yourdomain.com`.
+  </Tab>
+  <Tab title="Custom API" icon="settings">
+    Fetch data in your pages:
+
+    ```javascript
+    const data = await fetch('https://api.example.com/docs');
+    const docs = await data.json();
+    ```
+  </Tab>
+</Tabs>
+
+<Callout kind="info">
+  Replace `https://api.example.com` with your actual endpoint. Use `{YOUR_API_KEY}` for authentication.
+</Callout>
+
+## Support Resources
+
+Access help quickly through these channels.
+
+<Columns cols={3}>
+  <Card title="Documentation" icon="book-open" href="/docs/introduction">
+    Full guides and examples.
+  </Card>
+  <Card title="Community Forum" icon="users" href="https://forum.chaiyphopnilpat.com" target="_blank">
+    Ask questions and share tips.
+  </Card>
+  <Card title="Contact Support" icon="mail" href="mailto:support@chaiyphopnilpat.com" target="_blank">
+    Direct assistance for premium users.
+  </Card>
+</Columns>
+
+```mermaid
+graph TD
+    A[Issue?] --> B{Troubleshoot?}
+    B -- Yes --> C[FAQ & Steps]
+    B -- No --> D[Support Resources]
+    C --> E[Resolved]
+    D --> F[Contact Team]
+    F --> E
+```
+
+For advanced topics, explore the full docs navigation. Stay updated via our changelog.

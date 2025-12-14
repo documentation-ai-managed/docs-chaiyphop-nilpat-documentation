@@ -1,0 +1,121 @@
+---
+title: Quickstart Guide
+description: Get up and running with Chaiyphop Nilpat by creating your first documentation space and adding initial content.
+---
+
+## Overview
+
+Follow these steps to set up your Chaiyphop Nilpat account, create a documentation space, add your first page, and navigate effectively. You complete the process in under five minutes.
+
+<Callout kind="success">
+Congratulations on starting with Chaiyphop Nilpat! This guide uses realistic examples for a project called `my-project-docs`.
+</Callout>
+
+## Set up your account
+
+Sign up and log in to access your dashboard.
+
+<Steps>
+  <Step title="Create account" icon="user-plus">
+    Visit `https://app.chaiyphopnilpat.com/signup` and enter your email, name, and password.
+    
+    Verify your email via the confirmation link sent to your inbox.
+  </Step>
+  <Step title="Log in" icon="log-in">
+    Go to `https://app.chaiyphopnilpat.com/login`.
+    
+    Enter your credentials or use SSO if enabled.
+  </Step>
+</Steps>
+
+<Tabs>
+  <Tab title="Web Login" icon="globe">
+    Use your browser for the standard login flow.
+  </Tab>
+  <Tab title="Magic Link" icon="mail">
+    Request a magic link sent to your email for passwordless access.
+  </Tab>
+</Tabs>
+
+## Create a documentation space
+
+Organize your docs into spaces for different projects.
+
+<Steps>
+  <Step title="New space" icon="plus">
+    From the dashboard, click **New Space**.
+  </Step>
+  <Step title="Configure" icon="settings">
+    Name it `my-project-docs`, add a description like "Documentation for My Awesome Project", and select your brand color `#3B82F6`.
+  </Step>
+  <Step title="Publish" icon="globe">
+    Click **Create Space** to generate your space at `https://chaiyphopnilpat.com/my-project-docs`.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+Spaces support custom domains. Configure yours later in settings.
+</Callout>
+
+## Add your first document
+
+Create `quickstart.mdx` as your entry point.
+
+<Steps>
+  <Step title="New document" icon="file-plus">
+    In your space, select **New Document** and name it `quickstart.mdx`.
+  </Step>
+  <Step title="Add content" icon="edit-3">
+    Paste this starter MDX:
+  </Step>
+  <Step title="Preview & publish" icon="eye">
+    Preview changes, then click **Publish** to make it live.
+  </Step>
+</Steps>
+
+<CodeGroup tabs="MDX,Bash">
+```mdx
+---
+title: Welcome
+description: Start here.
+---
+
+## Hello World
+
+Your first doc is live!
+```
+```bash
+# From CLI (optional)
+chaiyphop docs new quickstart.mdx --space my-project-docs
+```
+</CodeGroup>
+
+## Basic navigation
+
+Explore key areas with these features.
+
+<Columns cols={2}>
+  <Card title="Sidebar" icon="layout" href="#">
+    Access spaces, docs, and settings. Use search for quick jumps.
+  </Card>
+  <Card title="Editor" icon="edit-3" href="#">
+    Real-time preview with syntax highlighting for MDX.
+  </Card>
+  <Card title="Versions" icon="git-branch" href="#">
+    Track changes and revert with built-in versioning.
+  </Card>
+  <Card title="Search" icon="search" href="#">
+    Full-text search across all docs in your space.
+  </Card>
+</Columns>
+
+<Expandable title="Advanced navigation tips" default-open="false">
+
+- Use `/` for command palette.
+- Keyboard shortcuts: `Cmd/Ctrl + K` for search, `Cmd/Ctrl + S` to save.
+
+</Expandable>
+
+<Callout kind="info">
+Ready for more? Explore themes and integrations next.
+</Callout>

@@ -1,0 +1,142 @@
+---
+title: Changelog
+description: Track updates, new features, and improvements in Chaiyphop Nilpat Documentation over time.
+---
+
+## Overview
+
+Stay informed about the latest releases in Chaiyphop Nilpat Documentation. You find detailed information on new features, improvements, bug fixes, and breaking changes here. Review the changelog regularly to understand updates that impact your documentation workflows.
+
+<Callout kind="info">
+  Subscribe to our RSS feed or GitHub notifications to receive changelog updates automatically.
+</Callout>
+
+## Recent Releases
+
+Check the most recent versions below. Each release includes categorized changes to help you quickly identify relevant updates.
+
+<Update label="2024-11-15" description="v2.0.0" tags={["feature", "breaking"]}>
+## New Features
+
+- Added real-time collaboration for multi-user editing sessions
+- Introduced AI-powered content suggestions for faster documentation creation
+- New theming system with support for custom brand colors like `#3B82F6`
+
+## Breaking Changes
+
+- Updated configuration schema; migrate your `docs.config.js` files
+- Removed legacy shortcodes in favor of MDX components
+
+## Improvements
+
+- Enhanced search performance by `>50%`
+- Better mobile responsiveness across all documentation pages
+
+## Bug Fixes
+
+- Fixed rendering issues with nested code blocks
+- Resolved authentication errors during preview mode
+</Update>
+
+<Update label="2024-10-20" description="v1.5.0" tags={["feature", "improvement"]}>
+## New Features
+
+- Integrated Mermaid diagram support with live editing
+- Added version pinning for stable documentation builds
+
+## Improvements
+
+- Optimized build times for large documentation sites
+- Improved accessibility with ARIA labels on all interactive components
+
+## Bug Fixes
+
+- Corrected ParamField rendering in dark mode
+- Fixed Tabs component state persistence across page reloads
+</Update>
+
+<Update label="2024-09-10" description="v1.0.0" tags={["feature"]}>
+## New Features
+
+- Core MDX component library including Steps, Cards, and CodeGroup
+- Full-text search across all documentation pages
+- Customizable navigation and sidebar generation
+
+## Improvements
+
+- Streamlined deployment to Vercel and Netlify
+- Added syntax highlighting for 20+ languages
+
+## Bug Fixes
+
+- Initial stability fixes for production environments
+</Update>
+
+## Upcoming Changes
+
+<ExpandableGroup>
+  <Expandable title="v2.1.0 (Planned for December 2024)" default-open="false">
+    Prepare for these enhancements:
+
+    - Native support for video embeds and interactive demos
+    - Advanced analytics dashboard for documentation usage
+    - GitHub integration for automatic changelog generation
+
+    <Callout kind="tip">
+      Test beta features in our preview environment at https://preview.chaiyphopnilpat.com.
+    </Callout>
+  </Expandable>
+</ExpandableGroup>
+
+## Quick Migration Guide
+
+Follow these steps to upgrade your documentation site to the latest version.
+
+<Steps>
+  <Step title="Backup Your Site" icon="database">
+    Create a full backup of your repository.
+  </Step>
+  <Step title="Update Dependencies" icon="package">
+    <CodeGroup tabs="npm,yarn">
+```bash
+npm install chaiyphopnilpat-docs@latest
+```
+```bash
+yarn add chaiyphopnilpat-docs@latest
+```
+    </CodeGroup>
+  </Step>
+  <Step title="Run Migration" icon="settings">
+    Execute the built-in migrator:
+    
+````bash
+npx chaiyphop-migrate
+````
+  </Step>
+  <Step title="Test Locally" icon="play">
+    Preview changes with `npm run dev`.
+  </Step>
+  <Step title="Deploy" icon="rocket">
+    Push to your hosting platform.
+  </Step>
+</Steps>
+
+## Feature Highlights
+
+Explore key additions across recent releases.
+
+<Columns cols={3}>
+  <Card title="Collaboration" icon="users" href="/docs/collaboration">
+    Edit documents with your team in real-time.
+  </Card>
+  <Card title="AI Suggestions" icon="sparkles" href="/docs/ai-features">
+    Generate content faster with intelligent prompts.
+  </Card>
+  <Card title="Custom Themes" icon="palette" href="/docs/theming">
+    Match your brand with `#3B82F6` and more.
+  </Card>
+</Columns>
+
+<Callout kind="success">
+  Contribute to the changelog by opening a pull request on GitHub.
+</Callout>

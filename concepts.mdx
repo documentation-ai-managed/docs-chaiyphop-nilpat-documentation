@@ -1,0 +1,139 @@
+---
+title: Core Concepts and Features
+description: Explore the fundamental concepts and advanced features of Chaiyphop Nilpat for effective documentation management.
+---
+
+## Overview
+
+Chaiyphop Nilpat provides a robust platform for managing your project documentation. You organize content using MDX files with YAML frontmatter, leverage powerful search capabilities, customize your site appearance, and export pages for sharing. These core concepts enable streamlined workflows from creation to distribution.
+
+<Columns cols={3}>
+  <Card title="Workflows" icon="git-branch" href="#">
+    Build documentation pipelines with version control integration.
+  </Card>
+  <Card title="Search" icon="search" href="#">
+    Find content instantly across your docs.
+  </Card>
+  <Card title="Customization" icon="palette" href="#">
+    Tailor themes and components to your brand.
+  </Card>
+</Columns>
+
+## Documentation Workflows
+
+You follow structured workflows to create, review, and publish documentation. Start by authoring MDX pages, then preview changes locally before deploying.
+
+```mermaid
+graph TD
+    A[Author MDX] --> B[Local Preview]
+    B --> C[Review & Edit]
+    C --> D[Commit & Push]
+    D --> E[Deploy Site]
+```
+
+<Steps>
+  <Step title="Author Content" icon="edit-3">
+    Create new MDX files in your `docs` directory with proper frontmatter.
+  </Step>
+  <Step title="Preview Locally" icon="eye">
+    Run `npm run dev` to serve your site at `http://localhost:3000`.
+  </Step>
+  <Step title="Deploy" icon="upload-cloud">
+    Push changes to trigger automatic builds and deployments.
+  </Step>
+</Steps>
+
+<Callout kind="tip">
+  Integrate with GitHub Actions for CI/CD pipelines to automate testing and deployment.
+</Callout>
+
+## Search and Filtering
+
+Chaiyphop Nilpat's search indexes all MDX content, supporting full-text queries and filters. You refine results by tags, categories, or date.
+
+| Filter Type | Description | Example Query |
+|-------------|-------------|---------------|
+| Tags       | Match by predefined tags | `tag:api`    |
+| Categories | Filter by doc sections  | `category:core` |
+| Date Range | Recent updates only     | `updated>2024-01-01` |
+
+<Tabs>
+  <Tab title="Basic Search" icon="search">
+    Enter keywords like `authentication` to find relevant pages.
+  </Tab>
+  <Tab title="Advanced Filters" icon="filter">
+    Combine terms: `api +tag:sdk updated>2024`.
+  </Tab>
+</Tabs>
+
+## Customization Options
+
+Tailor your documentation site with themes, components, and layouts. Edit configuration files to match your brand, using the blue accent color `#3B82F6`.
+
+<Tabs>
+  <Tab title="Theme Config" icon="palette">
+    ```tsx
+    // tailwind.config.js
+    module.exports = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#3B82F6',
+          },
+        },
+      },
+    };
+    ```
+  </Tab>
+  <Tab title="Custom Components" icon="code">
+    <CodeGroup tabs="MDX,JSX">
+      ```mdx
+      <Callout kind="info">
+        Custom callout example.
+      </Callout>
+      ```
+      ```jsx
+      // components/CustomCard.jsx
+      export function CustomCard({ title, children }) {
+        return (
+          <div className="p-6 border rounded-lg bg-blue-50">
+            <h3>{title}</h3>
+            {children}
+          </div>
+        );
+      }
+      ```
+    </CodeGroup>
+  </Tab>
+</Tabs>
+
+<Expandable title="Advanced Layouts" default-open="false">
+  Use `<Columns cols={2}>` for side-by-side content or `<Steps>` for tutorials. Override defaults in `next.config.js` for custom routing.
+</Expandable>
+
+## Exporting and Sharing
+
+Export your documentation as static sites or PDFs for offline access. Share individual pages via public links.
+
+<Steps>
+  <Step title="Generate Static Export" icon="download">
+    ```bash
+    npm run build
+    npm run export
+    ```
+    Outputs to `out/` directory.
+  </Step>
+  <Step title="PDF Export" icon="file-text">
+    Install `puppeteer` and run:
+    ```bash
+    npx puppeteer-pdf https://your-site.com/docs output.pdf
+    ```
+  </Step>
+  <Step title="Share Links" icon="share-2">
+    Copy permalink: `https://your-site.com/docs/concepts#search`.
+  </Step>
+</Steps>
+
+<Callout kind="success">
+  Exported sites retain full interactivity, including search and tabs.
+</Callout>
